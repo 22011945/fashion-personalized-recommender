@@ -1,0 +1,10 @@
+data/
+output/
+__pycache__/
+.ipynb_checkpoints/
+*.parquet
+*.zip
+kaggle.json
+access_token
+.env
+.kaggle/
